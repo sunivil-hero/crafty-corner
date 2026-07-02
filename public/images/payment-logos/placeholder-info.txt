@@ -1,0 +1,21 @@
+Payment Logo Images Directory
+=============================
+
+This directory should contain the following payment method logos:
+
+1. mix-by-yas.png - Mix by Yas logo
+2. mpesa.png - Vodacom M-Pesa logo  
+3. airtel-money.png - Airtel Money logo
+4. halopesa.png - HaloPesa logo
+5. visa-mastercard.png - Combined Visa/Mastercard logo
+6. default.png - Default fallback logo
+
+Recommended image specifications:
+- Format: PNG with transparency
+- Size: 120x80 pixels (3:2 aspect ratio)
+- Background: Transparent
+- Quality: High resolution for crisp display
+
+For demo purposes, you can use placeholder images or download official logos from the respective payment providers' brand resources.
+
+Note: This is a demo system - no actual payment processing occurs.
